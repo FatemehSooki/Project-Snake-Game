@@ -1,4 +1,4 @@
-# 🐍 Neon Snake Game
+# [🐍 Neon Snake Game](https://fatemehsooki.github.io/Project-Snake-Game/)
 
 A modern take on the classic Snake Game built with **Vanilla JavaScript**, **HTML**, **CSS**, and styled with a futuristic neon-inspired interface.
 
@@ -42,3 +42,14 @@ This project focuses on translating game mechanics into interactive browser expe
 * Sound effects and enhanced animations
 * Touch controls for mobile devices
 
+## 👩🏻‍💻 Developer
+
+- Fatemeh Sooki
+- Role - Frontend
+
+- Created - 2026-06-05
+
+- Mentor: [Parsa Ghorbanian](https://www.instagram.com/parsa_ghorbanian_web?igsh=MXQydDAxMW05ZjgyYg==)
+
+
+- How to reach me : with my [instagram](https://www.instagram.com/fatemeh_sooki?igsh=MXM4ZHBrNW55bmF0cQ==) and [linkedin](https://www.linkedin.com/in/fatemeh-sooki-197060396?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
