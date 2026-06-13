@@ -4,7 +4,9 @@ A modern take on the classic Snake Game built with **Vanilla JavaScript**, **HTM
 
 This project focuses on translating game mechanics into interactive browser experiences without relying on external game engines or frameworks. From handling keyboard events and managing the snake's movement to implementing collision detection and dynamic body growth, every feature was developed using core JavaScript concepts.
 
-<img src=''>
+## Preview
+
+<img src='img/Screenshot (1003).png'>
 
 ## ✨ Features
 
